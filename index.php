@@ -1,0 +1,8 @@
+<html> [cite: 59]
+<head> [cite: 60]
+<title>PHP Test</title> [cite: 61]
+</head> [cite: 62]
+<body> [cite: 63]
+<?php echo '<p>Hello World</p>'; ?> [cite: 64]
+</body> [cite: 65]
+</html> [cite: 66]
